@@ -1,0 +1,3 @@
+DevOps is a combination of development and operations.
+It helps teams deliver software faster and more reliably.
+Automation is an important part of DevOps.

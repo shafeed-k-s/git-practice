@@ -1,0 +1,4 @@
+Git is a version control system.
+Git tracks changes in files.
+Git allows developers to collaborate on projects.
+Git uses commits to save changes.
