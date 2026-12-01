@@ -2,3 +2,17 @@ Git is a version control system.
 Git tracks changes in files.
 Git allows developers to collaborate on projects.
 Git uses commits to save changes.
+
+Git helps developers track project history.
+Git supports branching and merging.
+Git makes collaboration easier.
+
+Git helps maintain a record of project changes.
+
+## Understanding Git Diff
+
+git diff shows changes that have not been staged.
+git diff --staged shows changes that are staged but not committed.
+git diff HEAD shows all changes compared with the latest commit.
+
+The difference is that git diff checks the working directory against the staging area, while git diff --staged checks the staging area against the latest commit. git diff HEAD compares the working directory against the latest commit.
