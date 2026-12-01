@@ -16,3 +16,6 @@ git diff --staged shows changes that are staged but not committed.
 git diff HEAD shows all changes compared with the latest commit.
 
 The difference is that git diff checks the working directory against the staging area, while git diff --staged checks the staging area against the latest commit. git diff HEAD compares the working directory against the latest commit.
+
+
+Add line A
